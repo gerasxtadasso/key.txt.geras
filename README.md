@@ -1,1 +1,1 @@
-# key.txt.geras
+TROPADOGERASXITT|TOSEMFREIO|premium|0
